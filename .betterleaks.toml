@@ -50,3 +50,14 @@ paths = [
 regexes = [
   '''\$\{POSTGRES_PASSWORD:-changeme_in_production\}''',
 ]
+
+# Fake passwords in the backend test fixtures (database settings, URL
+# parsing). targetRules attaches this allowlist to generic-password alone, so
+# every other rule still applies to these paths and generic-password still
+# applies everywhere else. One criterion, so condition needs no AND.
+[[allowlists]]
+description = "Fake passwords in backend test fixtures (generic-password only)"
+targetRules = ["generic-password"]
+paths = [
+  '''^apps/assistant-backend/tests/''',
+]
