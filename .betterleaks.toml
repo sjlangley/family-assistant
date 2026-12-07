@@ -50,3 +50,11 @@ paths = [
 regexes = [
   '''\$\{POSTGRES_PASSWORD:-changeme_in_production\}''',
 ]
+
+# Test fixtures need fake passwords; every other rule still scans these paths.
+[[allowlists]]
+description = "Fake passwords in backend test fixtures (generic-password only)"
+targetRules = ["generic-password"]
+paths = [
+  '''^apps/assistant-backend/tests/''',
+]
