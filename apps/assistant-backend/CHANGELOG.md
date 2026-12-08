@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.3](https://github.com/sjlangley/family-assistant/compare/assistant-backend-v0.1.2...assistant-backend-v0.1.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* **backend:** keep real password in alembic url built from components ([#190](https://github.com/sjlangley/family-assistant/issues/190)) ([7edb50d](https://github.com/sjlangley/family-assistant/commit/7edb50dbaaa1ad034827d7390054285ca3cd4e85)), closes [#174](https://github.com/sjlangley/family-assistant/issues/174)
+* **backend:** redact database credentials in startup logs ([#191](https://github.com/sjlangley/family-assistant/issues/191)) ([d060e4e](https://github.com/sjlangley/family-assistant/commit/d060e4e56b632793fa835cec7277950fe9c98017))
+
+
+### Documentation
+
+* move specs and plans into issues and remove stale docs ([#188](https://github.com/sjlangley/family-assistant/issues/188)) ([5422e53](https://github.com/sjlangley/family-assistant/commit/5422e53cd399ef45a8ee78304de33d0831df03af))
+
 ## [0.1.2](https://github.com/sjlangley/family-assistant/compare/assistant-backend-v0.1.1...assistant-backend-v0.1.2) (2026-10-21)
 
 
