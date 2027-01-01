@@ -29,7 +29,7 @@ dependencies = [
     "fastapi==0.165.0",
     "cachecontrol==0.15.0",
     "google-auth==2.63.1",
-    "gunicorn==26.2.0",
+    "gunicorn==27.0.1",
     "httpx==0.29.0",
     "itsdangerous==2.2.0",
     "pydantic==2.14.4",
