@@ -32,4 +32,4 @@ jobs:
       # Keep the version in step with the adr-check `rev` in
       # .pre-commit-config.yaml, so the hook and CI apply the same rules.
       - name: Check ADRs
-        uses: agentic-delivery-au/adr-check@v0.1.1
+        uses: agentic-delivery-au/adr-check@v0.2.0
